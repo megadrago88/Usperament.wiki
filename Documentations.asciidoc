@@ -1,1 +1,7 @@
 TODO!
+
+MS-DOCS for usb programming in windows: https://docs.microsoft.com/en-us/windows-hardware/drivers/usbcon/[WINUSB homepage]
+
+https://docs.microsoft.com/en-us/windows-hardware/drivers/ddi/content/_usbref/[Usbref]
+Overview of USB funcs, callbacks, etc.
+
