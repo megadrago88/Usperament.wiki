@@ -5,3 +5,5 @@ MS-DOCS for usb programming in windows: https://docs.microsoft.com/en-us/windows
 https://docs.microsoft.com/en-us/windows-hardware/drivers/ddi/content/_usbref/[Usbref]
 Overview of USB funcs, callbacks, etc.
 
+https://docs.microsoft.com/en-us/windows-hardware/drivers/usbcon/how-to-recover-from-usb-pipe-errors[Pipe errors]
+
